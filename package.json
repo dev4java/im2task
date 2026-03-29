@@ -1,0 +1,13 @@
+{
+  "name": "im2task",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "codex": "node src/cli.js codex",
+    "claude": "node src/cli.js claude",
+    "dev:wecom": "node src/dev/wecom-dev.js",
+    "test": "node --test"
+  }
+}
